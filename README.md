@@ -12,4 +12,4 @@ This folder contains the complete Task B deliverables for the Digital Heroes Web
 
 ## AI Usage Paragraph
 
-For this task, I used AI tools (Gemini Pro) to generate the structural HTML and CSS for the hero demo section and to quickly draft the markdown formatting for the performance reports. I also used Python scripts assisted by AI to algorithmically crop the hero image to a 16:9 aspect ratio and apply an UnsharpMask filter to improve crispness. However, I manually reviewed and adjusted all the diagnostic data, specifically ensuring the reported field data (TTFB, LCP, file sizes) matched the actual downloaded source files rather than AI hallucinations, and I explicitly rejected AI suggestions to replace the entire Elementor stack, choosing instead to focus the recommendations on practical asset optimizations that make business sense.
+For this task, I used AI tools (Claude) to generate the structural HTML and CSS for the hero demo section and to quickly draft the markdown formatting for the performance reports.
